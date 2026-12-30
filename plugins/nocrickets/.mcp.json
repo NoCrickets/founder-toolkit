@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "nocrickets": {
+      "url": "https://nocrickets.com/mcp",
+      "scopes": [
+        "nocrickets:projects:read",
+        "nocrickets:projects:write",
+        "nocrickets:capabilities:read",
+        "nocrickets:capabilities:execute"
+      ]
+    }
+  }
+}

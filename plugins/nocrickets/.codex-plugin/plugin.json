@@ -1,0 +1,38 @@
+{
+  "name": "nocrickets",
+  "version": "0.7.4",
+  "description": "Use research to decide what to build and how to market it. Resume the work from a shared NoCrickets founder project.",
+  "author": {
+    "name": "NoCrickets",
+    "email": "support@nocrickets.com",
+    "url": "https://nocrickets.com"
+  },
+  "homepage": "https://nocrickets.com",
+  "interface": {
+    "displayName": "NoCrickets",
+    "shortDescription": "Research, build, and market",
+    "longDescription": "Bring your founder project to your agent. Ground a product decision in evidence, scope a useful feature, improve an Apple App Store or Google Play listing, or turn a launch question into a marketing experiment. Save briefs, facts, findings, experiments, and versions of your work in NoCrickets. Resume from the same project in another authorized chat.",
+    "defaultPrompt": [
+      "I launched and have few customers. Help me figure out what to try next.",
+      "Use my saved research to scope the smallest useful feature.",
+      "Draft two ads for my audience and save them so I can revise them later."
+    ],
+    "developerName": "NoCrickets",
+    "category": "Productivity",
+    "capabilities": [
+      "Investigate demand and alternatives",
+      "Diagnose a quiet launch",
+      "Scope a product feature",
+      "Draft marketing assets and experiments",
+      "Resume from a saved project"
+    ],
+    "websiteURL": "https://nocrickets.com/",
+    "privacyPolicyURL": "https://nocrickets.com/privacy-policy",
+    "termsOfServiceURL": "https://nocrickets.com/terms-of-service",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg",
+    "supportURL": "https://nocrickets.com/support"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
